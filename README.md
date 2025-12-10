@@ -1,3 +1,7 @@
+# This repository has been archived
+
+This was an experiment in vibe coding. All source code was generated using Github Copilot.
+
 # To-Do Web App
 
 A simple web application for saving and managing a to-do list. Built with React (frontend) and Node.js/Express with SQLite (backend).
